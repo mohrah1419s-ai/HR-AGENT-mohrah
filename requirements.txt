@@ -1,0 +1,2 @@
+# Daleel has no third-party dependencies (Python 3.10+).
+# Optional: plug in any LLM client yourself via Daleel(llm_fn=...) / Daleel(extract_fn=...).
